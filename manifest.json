@@ -1,0 +1,82 @@
+{
+  "demo": {
+    "id": "FB01-2a3df3a4",
+    "commit": "a5e2a64cc123641fb42575a192707698d40b3381",
+    "profile": "approval2x2",
+    "route": "demo/",
+    "offline": "downloads/FB01-2a3df3a4-demo-offline.html",
+    "web_sha256": "7a16801ffc6fd1d28843d7638634ee8d27994da8ad92ac7276a9b812d3ddfc2d",
+    "offline_sha256": "644c1d1522f3e85276df7ab082b3caa5fc46b847817cae76fadbb717a731519e"
+  },
+  "game": {
+    "id": "Q3.1-8d35dd43",
+    "commit": "f474867c583f9ef05f0098502cf9abd6e862a69d",
+    "profile": "game2x2",
+    "route": "jogo/",
+    "offline": "downloads/Q3.1-8d35dd43-jogo-offline.html",
+    "web_sha256": "c91b3f98e75f9a5168ee6a60af454bc139c808099e202941ad5e7c325db342cd",
+    "offline_sha256": "51a3ce63fa302e1d3714f06015d60c1f4967251a7e3d643cfd61a6e5bb180109"
+  },
+  "gallery": [
+    {
+      "title": "Batalha com a formação revisada",
+      "path": "galeria/media/b38ddc37a69bf171-batalha-formacao-390x844.gif",
+      "sha256": "b38ddc37a69bf1716ef03cbb601ccc6191c400596a05d810db846d481fa9ca83"
+    },
+    {
+      "title": "Formação e batalha em 320×568",
+      "path": "galeria/media/527dee93444986e9-lado-a-lado-320x568.png",
+      "sha256": "527dee93444986e9f45a325cdf2cf55a7bf54d75375e63b0b3e4aef9a3d7ca30"
+    },
+    {
+      "title": "Formação e batalha em 390×844",
+      "path": "galeria/media/30fef5719f0309c1-lado-a-lado-390x844.png",
+      "sha256": "30fef5719f0309c100b083ad2d56345ceb0d5f5b29d50f6e2d2c57aee744efd7"
+    },
+    {
+      "title": "Formação e batalha em 412×915",
+      "path": "galeria/media/eaf2a309e11ee26b-lado-a-lado-412x915.png",
+      "sha256": "eaf2a309e11ee26b34539a7009881e984ab7c4620e7a98f88e1701b479287909"
+    },
+    {
+      "title": "Formação e batalha em desktop",
+      "path": "galeria/media/f540057ee9c63a25-lado-a-lado-1280x820.png",
+      "sha256": "f540057ee9c63a25ab0263c789f16591cb0b5265a0b7c41a03342e2471791adc"
+    },
+    {
+      "title": "Escala dos quatro heróis",
+      "path": "galeria/media/114f2a26346cbae5-escala-antes-depois.png",
+      "sha256": "114f2a26346cbae5fdf3de2c58eef069af04b8169f79dcc495dc9d2c2b4235f0"
+    },
+    {
+      "title": "Arqueira",
+      "path": "galeria/media/20f1be4900357af3-acoes-arqueira.gif",
+      "sha256": "20f1be4900357af3fc6332dec616f2ccf5e727f1f58338206a59c0c40198317c"
+    },
+    {
+      "title": "Clériga",
+      "path": "galeria/media/7ea3a363a1ce2446-acoes-clerigo.gif",
+      "sha256": "7ea3a363a1ce2446dc4a998794e6e825230598fbf7e7dbbf47de7fd43f966803"
+    },
+    {
+      "title": "Mago",
+      "path": "galeria/media/b3b933cd61d85ab1-acoes-mago.gif",
+      "sha256": "b3b933cd61d85ab198c2f01d829cf9c3c418288388625e128ce93f82ecbcb766"
+    },
+    {
+      "title": "Morcego",
+      "path": "galeria/media/7c623e949ad2c881-acoes-morcego.gif",
+      "sha256": "7c623e949ad2c88180f075e03dd204eb064608c5dc48ef75662ed3ff4a8abf0c"
+    },
+    {
+      "title": "Slime",
+      "path": "galeria/media/97709450c3b7c2b3-acoes-slime.gif",
+      "sha256": "97709450c3b7c2b3c484b9d4384fb3be2be18d008907a54dc05f0b3713c3e644"
+    },
+    {
+      "title": "Mago R5 com apoios registrados",
+      "path": "galeria/media/0f6434a2bbfe354f-mago-pivos-r5.gif",
+      "sha256": "0f6434a2bbfe354f00ec8d524fd5f627268d3498406ed6b9a2bbddd2c241ee01"
+    }
+  ]
+}
