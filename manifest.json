@@ -19,6 +19,51 @@
   },
   "gallery": [
     {
+      "title": "Teste no Pages · Batalha 320×568",
+      "path": "galeria/media/f0c3ef3d64d1b5c6-publico-batalha-320x568.png",
+      "sha256": "f0c3ef3d64d1b5c65de2e6071a3b5048f92bd8632e948bd4ae6b7e51f05aa536"
+    },
+    {
+      "title": "Teste no Pages · Combate contínuo 320×568",
+      "path": "galeria/media/028bf7ea7833fc53-publico-combate-320x568.gif",
+      "sha256": "028bf7ea7833fc53ad660e81465193ee4c1f3ec4550372a856858aa4c0d7c9c2"
+    },
+    {
+      "title": "Teste no Pages · Batalha 390×844",
+      "path": "galeria/media/e3809020e5a1f77b-publico-batalha-390x844.png",
+      "sha256": "e3809020e5a1f77ba56bd12c390a2182942bfa1baa66c61435d74e0fe1d5c396"
+    },
+    {
+      "title": "Teste no Pages · Combate contínuo 390×844",
+      "path": "galeria/media/d2140512fc4b1814-publico-combate-390x844.gif",
+      "sha256": "d2140512fc4b1814e3e5cb2e2df92ae7cd6bbc39f3e584ad6c999276ea90e809"
+    },
+    {
+      "title": "Teste no Pages · Mago R5 em combate, recorte em escala real",
+      "path": "galeria/media/8b6a8b0af85f59bc-publico-mago-r5-390x844.gif",
+      "sha256": "8b6a8b0af85f59bc75db5c5e1b6d8187272f99df5986ae744b96de963f9e63bc"
+    },
+    {
+      "title": "Teste no Pages · Quatro pets sob supremas simultâneas",
+      "path": "galeria/media/2492961e4fa0afa8-publico-supremas-390x844.png",
+      "sha256": "2492961e4fa0afa8a7d255f1c6fdf8a74e782f514b1583c1aa8de35b5e50475d"
+    },
+    {
+      "title": "Teste no Pages · Quatro pets durante a sequência de supremas",
+      "path": "galeria/media/6d8f15ad3ae48137-publico-supremas-390x844.gif",
+      "sha256": "6d8f15ad3ae48137bb87a24ce2fdda42221f1c20d456e3bf803d6814cb3d81dc"
+    },
+    {
+      "title": "Teste no Pages · Batalha desktop 1280×820",
+      "path": "galeria/media/eb7f92b26a9b1d77-publico-batalha-1280x820.png",
+      "sha256": "eb7f92b26a9b1d7714146a20f7975c16fce7353a2c6b91af2b1e8d997fae8085"
+    },
+    {
+      "title": "Teste no Pages · Combate contínuo desktop 1280×820",
+      "path": "galeria/media/53cd669b5abdab07-publico-combate-1280x820.gif",
+      "sha256": "53cd669b5abdab070692a6785a1e510c2d8bbe02649d00d37c3ce2d68a3c16d4"
+    },
+    {
       "title": "Batalha com a formação revisada",
       "path": "galeria/media/b38ddc37a69bf171-batalha-formacao-390x844.gif",
       "sha256": "b38ddc37a69bf1716ef03cbb601ccc6191c400596a05d810db846d481fa9ca83"
