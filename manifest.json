@@ -1,12 +1,12 @@
 {
   "demo": {
-    "id": "FB01-2a3df3a4",
-    "commit": "a5e2a64cc123641fb42575a192707698d40b3381",
+    "id": "FB01-4b4d12a1",
+    "commit": "ec8af28b495463e58063078285cf60c0a860bfc0",
     "profile": "approval2x2",
     "route": "demo/",
-    "offline": "downloads/FB01-2a3df3a4-demo-offline.html",
-    "web_sha256": "7a16801ffc6fd1d28843d7638634ee8d27994da8ad92ac7276a9b812d3ddfc2d",
-    "offline_sha256": "644c1d1522f3e85276df7ab082b3caa5fc46b847817cae76fadbb717a731519e"
+    "offline": "downloads/FB01-4b4d12a1-demo-offline.html",
+    "web_sha256": "0c14ffe2e2be632c7609ee693ca25a0aa7c1a327dbe6e1deda0cd5421538660e",
+    "offline_sha256": "68115f0e83e7e0e5e71ac1743cc71b2e2cff78b5f6e088ea073ea26dea46bf10"
   },
   "game": {
     "id": "Q3.1-8d35dd43",
@@ -19,109 +19,73 @@
   },
   "gallery": [
     {
-      "title": "Teste no Pages · Batalha 320×568",
-      "path": "galeria/media/f0c3ef3d64d1b5c6-publico-batalha-320x568.png",
-      "sha256": "f0c3ef3d64d1b5c65de2e6071a3b5048f92bd8632e948bd4ae6b7e51f05aa536"
+      "title": "Onda · perfis de escala · 320x568",
+      "path": "galeria/media/6d58fb6206d140d7-onda-comparativo-320x568.png",
+      "sha256": "6d58fb6206d140d76cf26c7ac3da352b35654b50a1435a6a99c0fafc23eea77d"
     },
     {
-      "title": "Teste no Pages · Combate contínuo 320×568",
-      "path": "galeria/media/028bf7ea7833fc53-publico-combate-320x568.gif",
-      "sha256": "028bf7ea7833fc53ad660e81465193ee4c1f3ec4550372a856858aa4c0d7c9c2"
+      "title": "Rei Goblin · perfis de escala · 320x568",
+      "path": "galeria/media/f647068e0b9af6a2-chefe-comparativo-320x568.png",
+      "sha256": "f647068e0b9af6a20c344645883bccc02920ffd5b1aac214c34997502a0f6465"
     },
     {
-      "title": "Teste no Pages · Batalha 390×844",
-      "path": "galeria/media/e3809020e5a1f77b-publico-batalha-390x844.png",
-      "sha256": "e3809020e5a1f77ba56bd12c390a2182942bfa1baa66c61435d74e0fe1d5c396"
+      "title": "Onda · perfis de escala · 390x844",
+      "path": "galeria/media/e98747a973d9f63e-onda-comparativo-390x844.png",
+      "sha256": "e98747a973d9f63e61fa33a60e3976edfb0d62f80fb2297de882d41c41a36a32"
     },
     {
-      "title": "Teste no Pages · Combate contínuo 390×844",
-      "path": "galeria/media/d2140512fc4b1814-publico-combate-390x844.gif",
-      "sha256": "d2140512fc4b1814e3e5cb2e2df92ae7cd6bbc39f3e584ad6c999276ea90e809"
+      "title": "Rei Goblin · perfis de escala · 390x844",
+      "path": "galeria/media/e3b9356c833c6cab-chefe-comparativo-390x844.png",
+      "sha256": "e3b9356c833c6cabb07d4a03f50ee38c2ba20283aeec6a3c2ec5b3d253cff2bb"
     },
     {
-      "title": "Teste no Pages · Mago R5 em combate, recorte em escala real",
-      "path": "galeria/media/8b6a8b0af85f59bc-publico-mago-r5-390x844.gif",
-      "sha256": "8b6a8b0af85f59bc75db5c5e1b6d8187272f99df5986ae744b96de963f9e63bc"
+      "title": "Onda · perfis de escala · 412x915",
+      "path": "galeria/media/21dc73b1dc671385-onda-comparativo-412x915.png",
+      "sha256": "21dc73b1dc671385605c89f22311f4dcec3cade2044e016dae83712bdd1ff659"
     },
     {
-      "title": "Teste no Pages · Quatro pets sob supremas simultâneas",
-      "path": "galeria/media/2492961e4fa0afa8-publico-supremas-390x844.png",
-      "sha256": "2492961e4fa0afa8a7d255f1c6fdf8a74e782f514b1583c1aa8de35b5e50475d"
+      "title": "Rei Goblin · perfis de escala · 412x915",
+      "path": "galeria/media/8159c6ae778071a7-chefe-comparativo-412x915.png",
+      "sha256": "8159c6ae778071a77aaa38f478797a1d00bda02fca3723ea4c8bf492816a446e"
     },
     {
-      "title": "Teste no Pages · Quatro pets durante a sequência de supremas",
-      "path": "galeria/media/6d8f15ad3ae48137-publico-supremas-390x844.gif",
-      "sha256": "6d8f15ad3ae48137bb87a24ce2fdda42221f1c20d456e3bf803d6814cb3d81dc"
+      "title": "Onda · perfis de escala · 1280x820",
+      "path": "galeria/media/26f9baad4fd961da-onda-comparativo-1280x820.png",
+      "sha256": "26f9baad4fd961da5463b3723491bc8c9d1502b92cb737e48e27a8f3757213a8"
     },
     {
-      "title": "Teste no Pages · Batalha desktop 1280×820",
-      "path": "galeria/media/eb7f92b26a9b1d77-publico-batalha-1280x820.png",
-      "sha256": "eb7f92b26a9b1d7714146a20f7975c16fce7353a2c6b91af2b1e8d997fae8085"
+      "title": "Rei Goblin · perfis de escala · 1280x820",
+      "path": "galeria/media/6bd6899501032a30-chefe-comparativo-1280x820.png",
+      "sha256": "6bd6899501032a30d1862a39922f9e3f901830729f6d7a29d5461e23ea783bc8"
     },
     {
-      "title": "Teste no Pages · Combate contínuo desktop 1280×820",
-      "path": "galeria/media/53cd669b5abdab07-publico-combate-1280x820.gif",
-      "sha256": "53cd669b5abdab070692a6785a1e510c2d8bbe02649d00d37c3ce2d68a3c16d4"
+      "title": "Onda com Lobo e Slime · 320x568",
+      "path": "galeria/media/288ec34a7026a26e-onda2-comparativo-320x568.png",
+      "sha256": "288ec34a7026a26ef6917c64fe1fe8194fc49dd69be52187289faeaf8196b56d"
     },
     {
-      "title": "Batalha com a formação revisada",
-      "path": "galeria/media/b38ddc37a69bf171-batalha-formacao-390x844.gif",
-      "sha256": "b38ddc37a69bf1716ef03cbb601ccc6191c400596a05d810db846d481fa9ca83"
+      "title": "Quatro supremas em andamento · 390x844",
+      "path": "galeria/media/9a0c4721c70d1c4a-supremas-390x844.png",
+      "sha256": "9a0c4721c70d1c4ab60c677b382e2d41ec4b68ea740c9d6fa2482012c4dc73d9"
     },
     {
-      "title": "Formação e batalha em 320×568",
-      "path": "galeria/media/527dee93444986e9-lado-a-lado-320x568.png",
-      "sha256": "527dee93444986e9f45a325cdf2cf55a7bf54d75375e63b0b3e4aef9a3d7ca30"
+      "title": "Quatro pets e supremas em combate · 390x844",
+      "path": "galeria/media/610a890c17d7c954-supremas-390x844.gif",
+      "sha256": "610a890c17d7c954e4eead7b0dd8571dc7703826cefef34506078bfa772c4d62"
     },
     {
-      "title": "Formação e batalha em 390×844",
-      "path": "galeria/media/30fef5719f0309c1-lado-a-lado-390x844.png",
-      "sha256": "30fef5719f0309c100b083ad2d56345ceb0d5f5b29d50f6e2d2c57aee744efd7"
-    },
-    {
-      "title": "Formação e batalha em 412×915",
-      "path": "galeria/media/eaf2a309e11ee26b-lado-a-lado-412x915.png",
-      "sha256": "eaf2a309e11ee26b34539a7009881e984ab7c4620e7a98f88e1701b479287909"
-    },
-    {
-      "title": "Formação e batalha em desktop",
-      "path": "galeria/media/f540057ee9c63a25-lado-a-lado-1280x820.png",
-      "sha256": "f540057ee9c63a25ab0263c789f16591cb0b5265a0b7c41a03342e2471791adc"
-    },
-    {
-      "title": "Escala dos quatro heróis",
-      "path": "galeria/media/114f2a26346cbae5-escala-antes-depois.png",
-      "sha256": "114f2a26346cbae5fdf3de2c58eef069af04b8169f79dcc495dc9d2c2b4235f0"
-    },
-    {
-      "title": "Arqueira",
-      "path": "galeria/media/20f1be4900357af3-acoes-arqueira.gif",
-      "sha256": "20f1be4900357af3fc6332dec616f2ccf5e727f1f58338206a59c0c40198317c"
-    },
-    {
-      "title": "Clériga",
-      "path": "galeria/media/7ea3a363a1ce2446-acoes-clerigo.gif",
-      "sha256": "7ea3a363a1ce2446dc4a998794e6e825230598fbf7e7dbbf47de7fd43f966803"
-    },
-    {
-      "title": "Mago",
-      "path": "galeria/media/b3b933cd61d85ab1-acoes-mago.gif",
-      "sha256": "b3b933cd61d85ab198c2f01d829cf9c3c418288388625e128ce93f82ecbcb766"
-    },
-    {
-      "title": "Morcego",
-      "path": "galeria/media/7c623e949ad2c881-acoes-morcego.gif",
-      "sha256": "7c623e949ad2c88180f075e03dd204eb064608c5dc48ef75662ed3ff4a8abf0c"
-    },
-    {
-      "title": "Slime",
-      "path": "galeria/media/97709450c3b7c2b3-acoes-slime.gif",
-      "sha256": "97709450c3b7c2b3c484b9d4384fb3be2be18d008907a54dc05f0b3713c3e644"
-    },
-    {
-      "title": "Mago R5 com apoios registrados",
-      "path": "galeria/media/0f6434a2bbfe354f-mago-pivos-r5.gif",
-      "sha256": "0f6434a2bbfe354f00ec8d524fd5f627268d3498406ed6b9a2bbddd2c241ee01"
+      "title": "Mago R5 · quadro de retorno à guarda",
+      "path": "galeria/media/586e4c41651e043f-mago-pivos-r5.gif",
+      "sha256": "586e4c41651e043ffb4526ac20277ae271f5380788077caa5f9f08a8b4d1eb02"
     }
-  ]
+  ],
+  "fallback": {
+    "id": "FB01-9dd227ee",
+    "commit": "1fee4264f388371521edfbe296722c495732caa1",
+    "profile": "approval2x2",
+    "route": "palco-anterior/",
+    "offline": "downloads/FB01-9dd227ee-palco-anterior-offline.html",
+    "web_sha256": "b46653752461aee6674b9f9840c5ea93277e5d2c662553ad8e6fbea5644bf867",
+    "offline_sha256": "cbf497d18f2d584018bba7bb8c2704817965c49d9eb9219744beb4e1cd8e1780"
+  }
 }
