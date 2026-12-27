@@ -1,19 +1,25 @@
 {
- "codigo": 27,
- "nome": "0.39.0",
+ "codigo": 28,
+ "nome": "0.40.0",
  "base": 26,
  "novidades": [
-  "Dez magias novas: nenhum herói repete mais o próprio efeito",
-  "Baldric: a Muralha Azul protege só ele, e soma com o escudo da suprema",
-  "Guerreiro: na suprema, todo golpe sai em dobro e cura ele",
-  "Seraphine: a suprema devolve a habilidade de todos na hora",
-  "Memória mais leve ao trocar de cenário"
+  "Vila: cada nível de um prédio põe uma peça nova ao lado dele",
+  "Vila: todo prédio tem uma animação",
+  "Campo de Treino mostra quem está treinando e deixa escolher",
+  "Castelo diz o nível máximo dos prédios",
+  "Muralha muda de aparência mais cedo",
+  "Conserto: Baldric e os outros da reserva agora treinam"
  ],
  "arquivos": [
   {
+   "p": "a/dae23ffabcac78.webp",
+   "h": "dae23ffabcac78df1fb798d3dab8413e9623493dd89a20042ab12707158e2c12",
+   "t": 42310
+  },
+  {
    "p": "index.html",
-   "h": "53526f580ff3f66a622d10ddd55e100d38f51a850eedf67638399016f1ea1900",
-   "t": 2710837
+   "h": "9fd37de82062e92d25e04d8fb543e3076bb8f9f7313e4772a57c4c3541cefae3",
+   "t": 2731080
   }
  ]
 }
