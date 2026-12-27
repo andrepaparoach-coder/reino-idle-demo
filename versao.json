@@ -1,1 +1,19 @@
-{"codigo": 26, "nome": "0.38.0", "base": 26, "novidades": [], "arquivos": []}
+{
+ "codigo": 27,
+ "nome": "0.39.0",
+ "base": 26,
+ "novidades": [
+  "Dez magias novas: nenhum herói repete mais o próprio efeito",
+  "Baldric: a Muralha Azul protege só ele, e soma com o escudo da suprema",
+  "Guerreiro: na suprema, todo golpe sai em dobro e cura ele",
+  "Seraphine: a suprema devolve a habilidade de todos na hora",
+  "Memória mais leve ao trocar de cenário"
+ ],
+ "arquivos": [
+  {
+   "p": "index.html",
+   "h": "53526f580ff3f66a622d10ddd55e100d38f51a850eedf67638399016f1ea1900",
+   "t": 2710837
+  }
+ ]
+}
