@@ -1,9 +1,9 @@
 {
- "codigo": 36,
- "nome": "0.41.5",
+ "codigo": 37,
+ "nome": "0.41.6",
  "base": 26,
  "novidades": [
-  "Seu progresso guardado está mais protegido, e a noite fora não se perde mais na virada do Passe. Trocar de subclasse no meio da luta não quebra mais o golpe."
+  "Melhorar um item agora custa sempre o mesmo para cada +N, seja qual for a fase ou a raridade. Desmontar item de fase e raridade maiores rende mais fragmentos, e a Torre, a Masmorra e o Passe também crescem com você. Os fragmentos que você já tinha foram convertidos para a conta nova."
  ],
  "arquivos": [
   {
@@ -13,8 +13,8 @@
   },
   {
    "p": "index.html",
-   "h": "a4f2bd0707d4bbef56f6f0d2983ff548345fdf65eea78006f6eeb557cedd0045",
-   "t": 2815927
+   "h": "63bdf72c5735c0162b107070cee5bfa038be1a17ab63fb0aa44fa7e86cb3f976",
+   "t": 2818236
   }
  ]
 }
