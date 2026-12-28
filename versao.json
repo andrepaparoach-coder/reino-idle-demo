@@ -1,12 +1,11 @@
 {
- "codigo": 32,
- "nome": "0.41.1",
+ "codigo": 33,
+ "nome": "0.41.2",
  "base": 26,
  "novidades": [
-  "Trocar um herói e voltar com ele não zera mais a espera das magias",
-  "Missão do dia impossível troca sozinha",
-  "Ao perder, a dica diz o que falta de verdade: ouro, madeira ou Castelo",
-  "Textos de habilidades corrigidos"
+  "O aviso de item melhor ou pior agora segue o que o item faz na luta: mais ataque vale mais que crítico e velocidade.",
+  "Na ficha do item da Clériga e da Seraphine aparece se o dano e a cura sobem ou descem.",
+  "Desmontar guarda o item quando ele pode ser melhor para um dos seus heróis."
  ],
  "arquivos": [
   {
@@ -16,8 +15,8 @@
   },
   {
    "p": "index.html",
-   "h": "f886d6176c25e0adf05b4a433ecc072d95c72278c2ce0692c912f72f7667f18f",
-   "t": 2788973
+   "h": "37b303a43cafb469c46332e15df65a1234d701cd5ddd45c9be256bfe4875791c",
+   "t": 2793562
   }
  ]
 }
