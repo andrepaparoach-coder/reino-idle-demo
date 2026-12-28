@@ -1,14 +1,12 @@
 {
- "codigo": 31,
- "nome": "0.41.0",
+ "codigo": 32,
+ "nome": "0.41.1",
  "base": 26,
  "novidades": [
-  "Subclasses: as 16 habilidades agora têm função própria e sobem de nível",
-  "Ritmo novo: as fases avançam aos poucos, sem subir 60 de uma vez e depois travar um mês",
-  "Chefes e elites mais perigosos: enfurecem durante a luta",
-  "O poder pedido em cada fase agora é o que a luta realmente exige",
-  "Escolher subclasse só fica verde com 50 cristais",
-  "Consertos: trocar herói caído não cura mais, e as esperas das habilidades não zeram"
+  "Trocar um herói e voltar com ele não zera mais a espera das magias",
+  "Missão do dia impossível troca sozinha",
+  "Ao perder, a dica diz o que falta de verdade: ouro, madeira ou Castelo",
+  "Textos de habilidades corrigidos"
  ],
  "arquivos": [
   {
@@ -18,8 +16,8 @@
   },
   {
    "p": "index.html",
-   "h": "d3e342a82adff554a284aa836ae9cb285c354a8ee4ecf9ca18bb9d7258ed9967",
-   "t": 2775320
+   "h": "f886d6176c25e0adf05b4a433ecc072d95c72278c2ce0692c912f72f7667f18f",
+   "t": 2788973
   }
  ]
 }
