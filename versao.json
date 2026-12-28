@@ -1,11 +1,12 @@
 {
- "codigo": 33,
- "nome": "0.41.2",
+ "codigo": 34,
+ "nome": "0.41.3",
  "base": 26,
  "novidades": [
-  "O aviso de item melhor ou pior agora segue o que o item faz na luta: mais ataque vale mais que crítico e velocidade.",
-  "Na ficha do item da Clériga e da Seraphine aparece se o dano e a cura sobem ou descem.",
-  "Desmontar guarda o item quando ele pode ser melhor para um dos seus heróis."
+  "Herói novo chega a 85% do nível do seu time, e quem tinha ficado para trás sobe uma vez.",
+  "Proteções de grupo se acumulam enquanto as duas estão ativas.",
+  "O ouro com o jogo fechado usa a fase que mais rendeu, sem contar luta de chefe.",
+  "O poder pedido nas fases finais agora é o que realmente vence."
  ],
  "arquivos": [
   {
@@ -15,8 +16,8 @@
   },
   {
    "p": "index.html",
-   "h": "37b303a43cafb469c46332e15df65a1234d701cd5ddd45c9be256bfe4875791c",
-   "t": 2793562
+   "h": "59ddc9fb71ded335a95067496421787436ac5fbfb1a0948926f25757c5ed73e3",
+   "t": 2796823
   }
  ]
 }
