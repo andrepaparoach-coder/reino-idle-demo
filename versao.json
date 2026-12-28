@@ -1,9 +1,9 @@
 {
- "codigo": 35,
- "nome": "0.41.4",
+ "codigo": 36,
+ "nome": "0.41.5",
  "base": 26,
  "novidades": [
-  "A ficha do item mostra quanto cada atributo muda em porcentagem e explica quando a troca empata"
+  "Seu progresso guardado está mais protegido, e a noite fora não se perde mais na virada do Passe. Trocar de subclasse no meio da luta não quebra mais o golpe."
  ],
  "arquivos": [
   {
@@ -13,8 +13,8 @@
   },
   {
    "p": "index.html",
-   "h": "0c210be9b18e5e9401163fec4ad64a727792d0ab9e96c8bb5379cfa7dae17883",
-   "t": 2801745
+   "h": "a4f2bd0707d4bbef56f6f0d2983ff548345fdf65eea78006f6eeb557cedd0045",
+   "t": 2815927
   }
  ]
 }
