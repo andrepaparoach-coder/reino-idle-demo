@@ -1,11 +1,10 @@
 {
- "codigo": 29,
- "nome": "0.40.1",
+ "codigo": 30,
+ "nome": "0.40.2",
  "base": 26,
  "novidades": [
-  "Vila: peça nova só aparece quando você sobe o nível",
-  "Oficinas com ferramenta trabalhando",
-  "Castelo com tochas no lugar dos cristais"
+  "Vila: o número de peças é o nível do prédio (Castelo 12, 12 tochas)",
+  "Vila: tocha, livro e ferramentas não somem mais ao mexer a tela"
  ],
  "arquivos": [
   {
@@ -15,8 +14,8 @@
   },
   {
    "p": "index.html",
-   "h": "b368536a27bfc382c40ffa8fbfd2e41f6c74b0f15e25b81e566948ae3e6fac56",
-   "t": 2732491
+   "h": "bd77d563c953a5a1145f3f0e1fe4120ec9809c33d2ccdbdebd467b5d4e1bbdb3",
+   "t": 2734607
   }
  ]
 }
