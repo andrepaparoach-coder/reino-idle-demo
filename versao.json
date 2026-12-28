@@ -1,12 +1,9 @@
 {
- "codigo": 34,
- "nome": "0.41.3",
+ "codigo": 35,
+ "nome": "0.41.4",
  "base": 26,
  "novidades": [
-  "Herói novo chega a 85% do nível do seu time, e quem tinha ficado para trás sobe uma vez.",
-  "Proteções de grupo se acumulam enquanto as duas estão ativas.",
-  "O ouro com o jogo fechado usa a fase que mais rendeu, sem contar luta de chefe.",
-  "O poder pedido nas fases finais agora é o que realmente vence."
+  "A ficha do item mostra quanto cada atributo muda em porcentagem e explica quando a troca empata"
  ],
  "arquivos": [
   {
@@ -16,8 +13,8 @@
   },
   {
    "p": "index.html",
-   "h": "59ddc9fb71ded335a95067496421787436ac5fbfb1a0948926f25757c5ed73e3",
-   "t": 2796823
+   "h": "0c210be9b18e5e9401163fec4ad64a727792d0ab9e96c8bb5379cfa7dae17883",
+   "t": 2801745
   }
  ]
 }
