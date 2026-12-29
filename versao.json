@@ -1,12 +1,13 @@
 {
- "codigo": 40,
- "nome": "0.41.9",
+ "codigo": 41,
+ "nome": "0.41.10",
  "base": 26,
  "novidades": [
-  "Quem começa um reino novo encontra as fases melhor divididas. Para quem já jogava, nenhum monstro ficou mais forte",
-  "A chance de Lendário sobe a cada peça sem sorte, até sair um",
-  "Lendário bem mais forte",
-  "Progresso guardado mais seguro e Bolsa que guarda uma peça para cada herói"
+  "Seu progresso guardado ficou mais protegido: se um pedaço estragar, só ele volta da cópia",
+  "Voltar a uma luta interrompida da Torre continua de onde parou. Na Campanha, os monstros feridos continuam feridos se você voltar em menos de um minuto",
+  "Com muitas peças trancadas, a Bolsa não desmonta mais a que faz falta",
+  "Passe em dois aparelhos soma os dias dos dois",
+  "Textos corrigidos: Lendário, subclasse, Dragãozinho e o recuo depois da derrota"
  ],
  "arquivos": [
   {
@@ -16,8 +17,8 @@
   },
   {
    "p": "index.html",
-   "h": "5e2a3503836d020bd375b205b7cd2f70d12de94303e20791aab888eb49a3a851",
-   "t": 2838994
+   "h": "db13c43a130f1967a0bc333354cc816c4369ec6188e02c2ea20c4753c96680e5",
+   "t": 2852862
   }
  ]
 }
