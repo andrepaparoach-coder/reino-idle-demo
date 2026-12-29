@@ -1,10 +1,12 @@
 {
- "codigo": 38,
- "nome": "0.41.7",
+ "codigo": 40,
+ "nome": "0.41.9",
  "base": 26,
  "novidades": [
-  "Item: tabela simples, Usando e Se trocar, com o veredito embaixo",
-  "O aviso de versão nova aparece assim que você abre o jogo"
+  "Quem começa um reino novo encontra as fases melhor divididas. Para quem já jogava, nenhum monstro ficou mais forte",
+  "A chance de Lendário sobe a cada peça sem sorte, até sair um",
+  "Lendário bem mais forte",
+  "Progresso guardado mais seguro e Bolsa que guarda uma peça para cada herói"
  ],
  "arquivos": [
   {
@@ -14,8 +16,8 @@
   },
   {
    "p": "index.html",
-   "h": "f2e6c7918a5899d2f8cd7cbbeab7c43ae7e6bce17ca60d5b89323ef4b7728096",
-   "t": 2821493
+   "h": "5e2a3503836d020bd375b205b7cd2f70d12de94303e20791aab888eb49a3a851",
+   "t": 2838994
   }
  ]
 }
