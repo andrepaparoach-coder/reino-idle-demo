@@ -1,11 +1,10 @@
 {
- "codigo": 44,
- "nome": "0.43.0",
+ "codigo": 45,
+ "nome": "0.43.1",
  "base": 26,
  "novidades": [
-  "Arena: com os 8 heróis, monte um time e enfrente rivais montados pelo jogo. Nível e itens não contam: vale o grupo que você escolhe. As 3 primeiras vitórias do dia dão prêmio, e a liga da semana paga cristais",
-  "Testes, dentro da Arena: experimente grupos, subclasses e habilidades contra bonecos ou uma fase e veja o dano de cada herói. É de graça e não muda nada no seu jogo. Abre depois da fase 1-10",
-  "Torre e Masmorra agora ficam juntas no botão Aventura"
+  "A Arena agora abre com 4 heróis, depois da fase 1-10. Só entra no time quem já chegou",
+  "Imagem que falhava ao abrir, como o cenário da Arena, agora volta sozinha em vez de sumir até fechar o jogo"
  ],
  "arquivos": [
   {
@@ -160,8 +159,8 @@
   },
   {
    "p": "index.html",
-   "h": "a72ef9788475474a5840a4777bebe5083a9107e62b8cbe401909f047ecfbc250",
-   "t": 3146284
+   "h": "c82148d532b2456c98b2ba18af7447fa3ee96a882d2b5f641a58d3a74d34fe28",
+   "t": 3148923
   },
   {
    "p": "s/chefe_m6_grifo_a.mp3",
