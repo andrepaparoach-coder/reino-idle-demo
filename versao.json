@@ -1,12 +1,12 @@
 {
- "codigo": 42,
- "nome": "0.42.0",
+ "codigo": 43,
+ "nome": "0.42.1",
  "base": 26,
  "novidades": [
-  "Região nova: Castelo nas Nuvens, com 20 fases, monstros, chefe, falas e música. Abre depois da fase 5-20",
-  "Campo de Treino consertado: quem está na reserva treina até o nível médio de quem luta",
-  "Todas as magias se mexem, e a Tempestade do Grifo foi refeita",
-  "Conta de teste, em Vila > Guia, no fim: um reino à parte com recurso infinito. O seu não muda"
+  "Missão de derrotar monstro não manda mais voltar para um mundo que você já passou",
+  "Os 8 heróis chegam bem mais cedo: o 5º e o 6º com o Castelo 4, o 7º e o 8º com o Castelo 5. A Taverna mostra o que falta para o próximo",
+  "O grupo começa toda fase com a vida cheia, subindo ou repetindo",
+  "Sem Clériga nem Seraphine na luta, o poder do grupo mostra só a parte que ele aguenta de verdade, com aviso na Formação, no mapa e na derrota"
  ],
  "arquivos": [
   {
@@ -161,8 +161,8 @@
   },
   {
    "p": "index.html",
-   "h": "59c93f570d0b5621f19d65962d9043c44715416a56442ddaec07d6bf4eb7664f",
-   "t": 2992441
+   "h": "364053e21b9c3f9f7ad5f858f09718015c870b14064bfbebabf2886a9e2d2514",
+   "t": 2999866
   },
   {
    "p": "s/chefe_m6_grifo_a.mp3",
