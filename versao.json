@@ -1,12 +1,11 @@
 {
- "codigo": 43,
- "nome": "0.42.1",
+ "codigo": 44,
+ "nome": "0.43.0",
  "base": 26,
  "novidades": [
-  "Missão de derrotar monstro não manda mais voltar para um mundo que você já passou",
-  "Os 8 heróis chegam bem mais cedo: o 5º e o 6º com o Castelo 4, o 7º e o 8º com o Castelo 5. A Taverna mostra o que falta para o próximo",
-  "O grupo começa toda fase com a vida cheia, subindo ou repetindo",
-  "Sem Clériga nem Seraphine na luta, o poder do grupo mostra só a parte que ele aguenta de verdade, com aviso na Formação, no mapa e na derrota"
+  "Arena: com os 8 heróis, monte um time e enfrente rivais montados pelo jogo. Nível e itens não contam: vale o grupo que você escolhe. As 3 primeiras vitórias do dia dão prêmio, e a liga da semana paga cristais",
+  "Testes, dentro da Arena: experimente grupos, subclasses e habilidades contra bonecos ou uma fase e veja o dano de cada herói. É de graça e não muda nada no seu jogo. Abre depois da fase 1-10",
+  "Torre e Masmorra agora ficam juntas no botão Aventura"
  ],
  "arquivos": [
   {
@@ -161,8 +160,8 @@
   },
   {
    "p": "index.html",
-   "h": "364053e21b9c3f9f7ad5f858f09718015c870b14064bfbebabf2886a9e2d2514",
-   "t": 2999866
+   "h": "a72ef9788475474a5840a4777bebe5083a9107e62b8cbe401909f047ecfbc250",
+   "t": 3146284
   },
   {
    "p": "s/chefe_m6_grifo_a.mp3",
