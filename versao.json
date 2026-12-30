@@ -1,24 +1,263 @@
 {
- "codigo": 41,
- "nome": "0.41.10",
+ "codigo": 42,
+ "nome": "0.42.0",
  "base": 26,
  "novidades": [
-  "Seu progresso guardado ficou mais protegido: se um pedaço estragar, só ele volta da cópia",
-  "Voltar a uma luta interrompida da Torre continua de onde parou. Na Campanha, os monstros feridos continuam feridos se você voltar em menos de um minuto",
-  "Com muitas peças trancadas, a Bolsa não desmonta mais a que faz falta",
-  "Passe em dois aparelhos soma os dias dos dois",
-  "Textos corrigidos: Lendário, subclasse, Dragãozinho e o recuo depois da derrota"
+  "Região nova: Castelo nas Nuvens, com 20 fases, monstros, chefe, falas e música. Abre depois da fase 5-20",
+  "Campo de Treino consertado: quem está na reserva treina até o nível médio de quem luta",
+  "Todas as magias se mexem, e a Tempestade do Grifo foi refeita",
+  "Conta de teste, em Vila > Guia, no fim: um reino à parte com recurso infinito. O seu não muda"
  ],
  "arquivos": [
+  {
+   "p": "a/01f247dfcb9ea3.webp",
+   "h": "01f247dfcb9ea34aae958e54c69aaa50b853124680963f12da65caed28406371",
+   "t": 146970
+  },
+  {
+   "p": "a/18b978918c0b48.webp",
+   "h": "18b978918c0b48b9562b420d0e0250620578b3cc0d525bb475d4551e5927a734",
+   "t": 5706
+  },
+  {
+   "p": "a/192454aca7bdc3.webp",
+   "h": "192454aca7bdc3b4c6e03efaaa1cad3afe2f9dfc7b063b0bf6426c6fd5b59dc7",
+   "t": 25388
+  },
+  {
+   "p": "a/21236b5543369c.webp",
+   "h": "21236b5543369cba890440b1aaebe629c077a9df1960fbbc1162bfaa5853b4d4",
+   "t": 85880
+  },
+  {
+   "p": "a/376a22d897f238.webp",
+   "h": "376a22d897f2383ca32d4a465b87ff2b451a1aba4d82a923d8f2ca52381efd85",
+   "t": 139416
+  },
+  {
+   "p": "a/3b793c3d6467c5.webp",
+   "h": "3b793c3d6467c5631052e6021705c3f90c29548d3dae0c899ef9739965167d4e",
+   "t": 9942
+  },
+  {
+   "p": "a/5abd73b58f0ead.webp",
+   "h": "5abd73b58f0ead75479ebb00758ff56dc3884573477999c81414f73c1fe1b549",
+   "t": 10164
+  },
+  {
+   "p": "a/5c945193a81f56.webp",
+   "h": "5c945193a81f568effdc42f85e59ba791f0ae6194325bf9866181dc99a3491e3",
+   "t": 26640
+  },
+  {
+   "p": "a/66adff500365db.webp",
+   "h": "66adff500365dbc144c387263dca7b7823e370ac7f0eddfe50a3f55ebc94c0db",
+   "t": 148992
+  },
+  {
+   "p": "a/722ed9ed718b24.webp",
+   "h": "722ed9ed718b24a67c25add60bc6e879b55fa047fdc59b7fae5e5dd66db95fbb",
+   "t": 89738
+  },
+  {
+   "p": "a/73851c7efd4a71.webp",
+   "h": "73851c7efd4a71ee22ea159be2f45192db9ed01fa4a0cfe45a381aa3edf367f3",
+   "t": 130020
+  },
+  {
+   "p": "a/7ade12b71ce7b6.webp",
+   "h": "7ade12b71ce7b668d24409203afd34f86591755a94dbb7f786a00251927377ef",
+   "t": 70872
+  },
+  {
+   "p": "a/81d633f1281724.webp",
+   "h": "81d633f1281724656ac03aa18bab5010baa929f3501877dfc63361449516f09f",
+   "t": 13356
+  },
+  {
+   "p": "a/82b06e78f0e425.webp",
+   "h": "82b06e78f0e425b78c194315d72406314b27bf6feb4cfe594329345964c673b1",
+   "t": 871626
+  },
+  {
+   "p": "a/8ec6b159fc3b41.webp",
+   "h": "8ec6b159fc3b41cc286c6d83807fbcacba8d08b4c53d40aac2671867703d0424",
+   "t": 158198
+  },
+  {
+   "p": "a/a8e170e7993b45.webp",
+   "h": "a8e170e7993b45ebd2bbc13d0e1aa088a9a0dbecc753fb3c18b4ce8985a58699",
+   "t": 130794
+  },
   {
    "p": "a/b28aa27e612514.webp",
    "h": "b28aa27e612514edc9349fc73e42b6f0058d54586ce22f3d60664b61fc85b2e5",
    "t": 51824
   },
   {
+   "p": "a/b44fb6c7ef3045.webp",
+   "h": "b44fb6c7ef3045eac2eb47a23a1bfa25b49d463d17aaa01c67b120844b43b8f1",
+   "t": 137456
+  },
+  {
+   "p": "a/ba0278ce723999.webp",
+   "h": "ba0278ce72399997240134d85aeaf2e16581cd893f29bfdea9d89a1e706f43d4",
+   "t": 237004
+  },
+  {
+   "p": "a/ba7867ee513b42.webp",
+   "h": "ba7867ee513b42f650faa8cba878461d214c0b60653196833129e7ea61899591",
+   "t": 137022
+  },
+  {
+   "p": "a/be78a55e9c8aee.webp",
+   "h": "be78a55e9c8aeeef66378f3e1ceb33a40bc7b5f32f7bdf170b99eaa88c4da7b8",
+   "t": 4860
+  },
+  {
+   "p": "a/c6299fc0284016.webp",
+   "h": "c6299fc02840167ba0567d82d86e86f8bcb47352f56dc155233295ec43d1c87b",
+   "t": 9672
+  },
+  {
+   "p": "a/ccd041c92abe20.webp",
+   "h": "ccd041c92abe2056b6e29f288268313b6100f6bf6ff647fbef09ed48581cf88e",
+   "t": 180068
+  },
+  {
+   "p": "a/cd07714de08a52.webp",
+   "h": "cd07714de08a528fce6d8d2dfd4064f2506fbbc23f7a8fc3f4a9e485e1203470",
+   "t": 220096
+  },
+  {
+   "p": "a/d015e40b374f4f.webp",
+   "h": "d015e40b374f4fd5d853542fd98665cb0ce64ffdb59b5c681d80ba3dc8624d4e",
+   "t": 8758
+  },
+  {
+   "p": "a/d2c45f133284c7.webp",
+   "h": "d2c45f133284c726e0a6035a6891c184790cf96e582f34a30d39392fc2e8a220",
+   "t": 764638
+  },
+  {
+   "p": "a/d932bf6c022d56.webp",
+   "h": "d932bf6c022d567e3af460b5dbac126e3ee0cfa041e5f143992a7e35414dff64",
+   "t": 213476
+  },
+  {
+   "p": "a/d981d9cf75f13b.webp",
+   "h": "d981d9cf75f13b572d967f1a362f7449e668f7f5fb8b3b486fe8b85cddb7902c",
+   "t": 9138
+  },
+  {
+   "p": "a/dd83320b2df7de.webp",
+   "h": "dd83320b2df7dec3074a2510ad050f6fb70d24cdecdc09bf25b681e9bf63fbe2",
+   "t": 29846
+  },
+  {
+   "p": "a/ff14b4a4f43103.webp",
+   "h": "ff14b4a4f43103ed930631aed30b406d2bf9a6593df50aef566abe342bd6b0e0",
+   "t": 579482
+  },
+  {
    "p": "index.html",
-   "h": "db13c43a130f1967a0bc333354cc816c4369ec6188e02c2ea20c4753c96680e5",
-   "t": 2852862
+   "h": "59c93f570d0b5621f19d65962d9043c44715416a56442ddaec07d6bf4eb7664f",
+   "t": 2992441
+  },
+  {
+   "p": "s/chefe_m6_grifo_a.mp3",
+   "h": "43dadada7bdd7ac646e910ac29b8e968eb053d14f1a6d986bb9f7749097d9a56",
+   "t": 8109
+  },
+  {
+   "p": "s/m6_arqueiro_a.mp3",
+   "h": "fe3399a33b0f52a4293fcded43e102e95eb50bac6e94d9bb7d182635bd2857ef",
+   "t": 3825
+  },
+  {
+   "p": "s/m6_capitao_a.mp3",
+   "h": "2343f77beb94b9f31830cb5561182778be0b8da5064736f79bfc4d1ffd8c9287",
+   "t": 5337
+  },
+  {
+   "p": "s/m6_espirito_a.mp3",
+   "h": "6968c6211b9afae5d5f47ef975cada37e4b5309dbfb8174a0e4b4eaa0b5d6539",
+   "t": 5589
+  },
+  {
+   "p": "s/m6_filhote_a.mp3",
+   "h": "61839c2617c75804db5656bb738acffe1cf01c770894c44a6077b8ce60e3f61b",
+   "t": 3825
+  },
+  {
+   "p": "s/m6_gargula_a.mp3",
+   "h": "562a4ab147db030373d421cd461da81ca46972f192d83ed47ee39047d503c43b",
+   "t": 4833
+  },
+  {
+   "p": "s/mm_chefe_m6_grifo_a.mp3",
+   "h": "d8cd67f94bd61b0cd0386918812724bf00cf20b55f700eb87791c99a2adcbdfe",
+   "t": 13905
+  },
+  {
+   "p": "s/mm_m6_arqueiro_a.mp3",
+   "h": "b3f174e4f3265388acced86418fa5ab2305998e4b10f3c630025a68a004347e6",
+   "t": 6849
+  },
+  {
+   "p": "s/mm_m6_capitao_a.mp3",
+   "h": "f80bdf2702c65feee866de091fd80c7b49b4a49f85d0314330b34688d53e1c93",
+   "t": 8613
+  },
+  {
+   "p": "s/mm_m6_espirito_a.mp3",
+   "h": "ea871887c68c058496ef134167cfba3bddd7604c9193ad1e835640d142d89c29",
+   "t": 9369
+  },
+  {
+   "p": "s/mm_m6_filhote_a.mp3",
+   "h": "2d6a340599a26c589e005e33c662b56c864f936b22d95becff3fd32f8c4ef39f",
+   "t": 6597
+  },
+  {
+   "p": "s/mm_m6_gargula_a.mp3",
+   "h": "b15327c9ea6ced0309f28578db32877474874270f0b3ab7e5ba3bbe76680108e",
+   "t": 8361
+  },
+  {
+   "p": "s/mundo6.mp3",
+   "h": "1797d52aa61d8c1fd7bef98bb1f3e30fa391840c0a066965a8198f751e277a9e",
+   "t": 660421
+  },
+  {
+   "p": "s/pet_beijaflor_a.mp3",
+   "h": "7b4c02380aa372e6b0cacc2e02bf10d0926893bea22de9e225f71d341a83ccff",
+   "t": 4329
+  },
+  {
+   "p": "s/pet_beijaflor_b.mp3",
+   "h": "281e17b2daafdd8905865c1f229fdeb9af42ee736af2470459db771d3294d9d7",
+   "t": 4077
+  },
+  {
+   "p": "s/pet_cordeiro_a.mp3",
+   "h": "fe8ab051dabde3c287428c23c4bce071682bc407009234ad4de38313fcd30039",
+   "t": 3573
+  },
+  {
+   "p": "s/pet_cordeiro_b.mp3",
+   "h": "3f1ce44d41d2b0073d51c6541333368e64348096213770bf8492b14d8b5137f7",
+   "t": 4833
+  },
+  {
+   "p": "s/pet_grifinho_a.mp3",
+   "h": "e13cdd6f0266784810b433e08df1a2b0e8b6fa26a0c8200b2403635d1b3be2e0",
+   "t": 3069
+  },
+  {
+   "p": "s/pet_grifinho_b.mp3",
+   "h": "729e7632d5954377dce0088addf2cd57668b2792ad063fefe7dcdb3bc669554b",
+   "t": 4329
   }
  ]
 }
