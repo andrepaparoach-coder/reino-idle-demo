@@ -1,16 +1,22 @@
 {
- "codigo": 45,
- "nome": "0.43.1",
+ "codigo": 46,
+ "nome": "0.44.0",
  "base": 26,
  "novidades": [
-  "A Arena agora abre com 4 heróis, depois da fase 1-10. Só entra no time quem já chegou",
-  "Imagem que falhava ao abrir, como o cenário da Arena, agora volta sozinha em vez de sumir até fechar o jogo"
+  "A Arena ganhou o seu próprio cenário, e cada divisão tem o seu emblema",
+  "Molduras para o retrato no Ouro e na Platina, e estandarte na parede da arena na Diamante",
+  "Boneco de treino nos Testes e ícone novo no botão Aventura"
  ],
  "arquivos": [
   {
    "p": "a/01f247dfcb9ea3.webp",
    "h": "01f247dfcb9ea34aae958e54c69aaa50b853124680963f12da65caed28406371",
    "t": 146970
+  },
+  {
+   "p": "a/0acea22cfb22ec.webp",
+   "h": "0acea22cfb22ec1304f02fc433abb8fbb10da10040e69fa8955811c2317cc061",
+   "t": 19106
   },
   {
    "p": "a/18b978918c0b48.webp",
@@ -28,6 +34,11 @@
    "t": 85880
   },
   {
+   "p": "a/368129d432646b.webp",
+   "h": "368129d432646be6969fc65eaf3cce7a0ac905c626aa4a0fa718cc2a15d7361e",
+   "t": 11448
+  },
+  {
    "p": "a/376a22d897f238.webp",
    "h": "376a22d897f2383ca32d4a465b87ff2b451a1aba4d82a923d8f2ca52381efd85",
    "t": 139416
@@ -36,6 +47,11 @@
    "p": "a/3b793c3d6467c5.webp",
    "h": "3b793c3d6467c5631052e6021705c3f90c29548d3dae0c899ef9739965167d4e",
    "t": 9942
+  },
+  {
+   "p": "a/40246d614dc3b9.webp",
+   "h": "40246d614dc3b91c803d7684ed1c52fc48434409b8b83cc45477dda82622daa8",
+   "t": 23742
   },
   {
    "p": "a/5abd73b58f0ead.webp",
@@ -51,6 +67,16 @@
    "p": "a/66adff500365db.webp",
    "h": "66adff500365dbc144c387263dca7b7823e370ac7f0eddfe50a3f55ebc94c0db",
    "t": 148992
+  },
+  {
+   "p": "a/674d5f300c664a.webp",
+   "h": "674d5f300c664a912f3320ec96ed60d4756a657a21176ad4ea53caeefe87e626",
+   "t": 92384
+  },
+  {
+   "p": "a/6a3c5cd9ac0597.webp",
+   "h": "6a3c5cd9ac059791134b4b8dfbb7f41d22c5666b79b1430c16577f1477dd0ea1",
+   "t": 83398
   },
   {
    "p": "a/722ed9ed718b24.webp",
@@ -108,9 +134,24 @@
    "t": 137022
   },
   {
+   "p": "a/bc0489eb5826c3.webp",
+   "h": "bc0489eb5826c3ec85d4c0434303f8c4caf3a12a447cc69e0e9366611560a3bd",
+   "t": 16166
+  },
+  {
    "p": "a/be78a55e9c8aee.webp",
    "h": "be78a55e9c8aeeef66378f3e1ceb33a40bc7b5f32f7bdf170b99eaa88c4da7b8",
    "t": 4860
+  },
+  {
+   "p": "a/c4e00db6a212f1.webp",
+   "h": "c4e00db6a212f1ffe0f03d2166bbc3d7f1aa14627ac745c4278f967febe92c4e",
+   "t": 5740
+  },
+  {
+   "p": "a/c5f9a203f521a2.webp",
+   "h": "c5f9a203f521a245b916fce3ef0fde12f7ba08cc35cd4ccb1bb3f6b7d9c19e4c",
+   "t": 15904
   },
   {
    "p": "a/c6299fc0284016.webp",
@@ -138,6 +179,11 @@
    "t": 764638
   },
   {
+   "p": "a/d48231610ebc0b.webp",
+   "h": "d48231610ebc0ba0d2752778826b2fff515f4c621f0ef09592e498fad553121a",
+   "t": 31038
+  },
+  {
    "p": "a/d932bf6c022d56.webp",
    "h": "d932bf6c022d567e3af460b5dbac126e3ee0cfa041e5f143992a7e35414dff64",
    "t": 213476
@@ -148,9 +194,24 @@
    "t": 9138
   },
   {
+   "p": "a/db58973afd911c.webp",
+   "h": "db58973afd911c20912623dea1e4bf7fdf0b882c2ada545c922160d4586d1c79",
+   "t": 29822
+  },
+  {
    "p": "a/dd83320b2df7de.webp",
    "h": "dd83320b2df7dec3074a2510ad050f6fb70d24cdecdc09bf25b681e9bf63fbe2",
    "t": 29846
+  },
+  {
+   "p": "a/f93d964100f33f.webp",
+   "h": "f93d964100f33fe30fe9b94ed8f5a9977c4a106a23178b0a9c19d556e0ec00df",
+   "t": 23226
+  },
+  {
+   "p": "a/fb154df2979bcb.webp",
+   "h": "fb154df2979bcb001ad0dc5edd6082a15830c1cf87a365ad0ecbd14fc5aa322d",
+   "t": 12842
   },
   {
    "p": "a/ff14b4a4f43103.webp",
@@ -159,8 +220,8 @@
   },
   {
    "p": "index.html",
-   "h": "c82148d532b2456c98b2ba18af7447fa3ee96a882d2b5f641a58d3a74d34fe28",
-   "t": 3148923
+   "h": "97ef5ee67f638095ab1b89c4d173302bb29713b448cbe4d30d37d9b8bff86003",
+   "t": 3149589
   },
   {
    "p": "s/chefe_m6_grifo_a.mp3",
