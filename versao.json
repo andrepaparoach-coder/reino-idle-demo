@@ -1,11 +1,10 @@
 {
- "codigo": 48,
- "nome": "0.44.2",
+ "codigo": 49,
+ "nome": "0.44.3",
  "base": 26,
  "novidades": [
-  "Liga da Arena: vale a melhor divisão que você alcançar na semana; perder depois não baixa o prêmio",
-  "Campo de Treino: lugar vazio no grupo conta como zero no nível máximo do treino, e a ficha avisa",
-  "Tirar um herói do grupo por um instante não apaga mais o treino dos outros"
+  "Menos travadas rápidas nas lutas da Campanha, da Torre e da Masmorra",
+  "Guia da Vila: Medir desempenho (teste) mostra como o jogo roda no seu celular"
  ],
  "arquivos": [
   {
@@ -220,8 +219,8 @@
   },
   {
    "p": "index.html",
-   "h": "c92cc49228e5e1198aa6f8133333e16028602ab96567044d35664ee1b9ddad51",
-   "t": 3156560
+   "h": "1d76966f87ab601e2038240a9e46d17e8729e8c70f163fe179819f331c34a7c7",
+   "t": 3163336
   },
   {
    "p": "s/chefe_m6_grifo_a.mp3",
