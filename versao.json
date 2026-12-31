@@ -1,11 +1,12 @@
 {
- "codigo": 46,
- "nome": "0.44.0",
+ "codigo": 47,
+ "nome": "0.44.1",
  "base": 26,
  "novidades": [
-  "A Arena ganhou o seu próprio cenário, e cada divisão tem o seu emblema",
-  "Molduras para o retrato no Ouro e na Platina, e estandarte na parede da arena na Diamante",
-  "Boneco de treino nos Testes e ícone novo no botão Aventura"
+  "Castelo nas Nuvens nos Testes: escolha as fases do capítulo 6 e veja o vento de cada uma",
+  "Passe em dois aparelhos: o primeiro dia da trilha agora conta nos dois",
+  "Progresso guardado mais seguro: um pedaço estragado não troca mais o reino inteiro",
+  "Consertos na Arena e no Grifinho, e textos mais claros"
  ],
  "arquivos": [
   {
@@ -220,8 +221,8 @@
   },
   {
    "p": "index.html",
-   "h": "97ef5ee67f638095ab1b89c4d173302bb29713b448cbe4d30d37d9b8bff86003",
-   "t": 3149589
+   "h": "e438f8600ff28a22888b3a069a42e7df1a8b6ebe8868fd73287db5f2f0424510",
+   "t": 3153649
   },
   {
    "p": "s/chefe_m6_grifo_a.mp3",
