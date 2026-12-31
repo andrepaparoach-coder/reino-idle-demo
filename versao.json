@@ -1,12 +1,11 @@
 {
- "codigo": 47,
- "nome": "0.44.1",
+ "codigo": 48,
+ "nome": "0.44.2",
  "base": 26,
  "novidades": [
-  "Castelo nas Nuvens nos Testes: escolha as fases do capítulo 6 e veja o vento de cada uma",
-  "Passe em dois aparelhos: o primeiro dia da trilha agora conta nos dois",
-  "Progresso guardado mais seguro: um pedaço estragado não troca mais o reino inteiro",
-  "Consertos na Arena e no Grifinho, e textos mais claros"
+  "Liga da Arena: vale a melhor divisão que você alcançar na semana; perder depois não baixa o prêmio",
+  "Campo de Treino: lugar vazio no grupo conta como zero no nível máximo do treino, e a ficha avisa",
+  "Tirar um herói do grupo por um instante não apaga mais o treino dos outros"
  ],
  "arquivos": [
   {
@@ -221,8 +220,8 @@
   },
   {
    "p": "index.html",
-   "h": "e438f8600ff28a22888b3a069a42e7df1a8b6ebe8868fd73287db5f2f0424510",
-   "t": 3153649
+   "h": "c92cc49228e5e1198aa6f8133333e16028602ab96567044d35664ee1b9ddad51",
+   "t": 3156560
   },
   {
    "p": "s/chefe_m6_grifo_a.mp3",
