@@ -1,11 +1,10 @@
 {
- "codigo": 50,
- "nome": "0.45.0",
+ "codigo": 51,
+ "nome": "0.46.0",
  "base": 26,
  "novidades": [
-  "Salve até 5 formações e troque de time com um toque, na Campanha, Torre, Masmorra e Arena",
-  "Arena: a subclasse e a habilidade do rival só aparecem na luta e no resultado",
-  "Perdeu na Arena? O time que venceu você fica com a ficha aberta para a revanche"
+  "Modo rápido na Masmorra e no Submundo: vence na hora, no último nível que você já venceu",
+  "Conserto: as imagens novas voltam a aparecer na conta de teste"
  ],
  "arquivos": [
   {
@@ -220,8 +219,8 @@
   },
   {
    "p": "index.html",
-   "h": "cce107fe7ec1f200b65a5cd685276157cba68111a2c162f8b16340c7479f3d83",
-   "t": 3185721
+   "h": "49c3846756b1cbdfa21ff83270f454739f456309b1824d2ef7ca5f01939ce1c8",
+   "t": 3188903
   },
   {
    "p": "s/chefe_m6_grifo_a.mp3",
